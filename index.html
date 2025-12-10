@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Bún Nước Lèo Sóc Trăng</title>
+<style>
+  :root{
+    --bg:#d9c6a5;
+    --accent:#7a4a00;
+    --nav:#333;
+  }
+  body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    line-height:1.6;
+    background:var(--bg);
+    scroll-behavior:smooth;
+  }
+
+  /* fixed menu */
+  nav{
+    position:fixed;
+    top:0;
+    left:0;
+    right:0;
+    background:var(--nav);
+    padding:12px 10px;
+    z-index:999;
+    display:flex;
+    justify-content:center;
+    gap:18px;
+  }
+  nav a{ color:#fff; text-decoration:none; font-weight:700; }
+  nav a:hover{ color: #ffd84d; }
+
+  /* banner */
+  .banner{
+    height:250px;
+    margin-top:56px; /* space for menu */
+    background-image:url("https://i.pinimg.com/736x/51/ba/43/51ba43bb7ef8f72e846305ec64718d3f.jpg");
+    background-size:cover;
+    background-position:center;
+    position:relative;
+    border-radius:0 0 18px 18px;
+    overflow:hidden;
+  }
+  .banner::after{
+    content:"";
+    position:absolute; inset:0;
+    background:rgba(0,0,0,0.4);
+  }
+
+  /* content */
+  .content{ padding:20px; max-width:1100px; margin:0 auto; }
+
+  /* ensure section title not hidden by nav */
+  section{ scroll-margin-top:80px; margin-bottom:48px; }
+  .card{
+    background: rgba(255,255,255,0.6);
+    padding:16px;
+    border-radius:10px;
+  }
+  h2{ color:var(--accent); margin:0 0 12px 0; }
+
+  /* chebien layout */
+  .chebien{
+    display:flex;
+    gap:18px;
+    align-items:flex-start;
+  }
+  .chebien .text{ flex:1; min-width:200px; }
+  .chebien .video{ width:360px; min-width:260px; height:215px; border-radius:10px; overflow:hidden; background:#000; }
+
+  /* gallery ziczac */
+  .gallery{
+    display:grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap:16px;
+    align-items:center;
+  }
+  .gallery img{ width:100%; display:block; border-radius:12px; }
+
+  /* responsive */
+  @media (max-width:800px){
+    .chebien{ flex-direction:column; }
+    .chebien .video{ width:100%; height:250px; min-width:0; }
+    .gallery{ grid-template-columns: 1fr; }
+    .banner{ height:200px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#trangchu">Trang chủ</a>
+  <a href="#gioithieu">Giới thiệu</a>
+  <a href="#nguyenlieu">Nguyên liệu</a>
+  <a href="#chebien">Cách chế biến</a>
+  <a href="#diadiem">Địa điểm</a>
+  <a href="#hinhanh">Hình ảnh</a>
+  <a href="#lienhe">Liên hệ</a>
+</nav>
+
+<!-- BANNER -->
+<div class="banner" id="trangchu" role="img" aria-label="Bún Nước Lèo"></div>
+
+<!-- CONTENT -->
+<div class="content">
+
+  <section id="gioithieu" class="card">
+    <h2>1. Giới thiệu</h2>
+<p>Bún nước lèo là món ăn đặc trưng vùng Tây Nam Bộ, nổi tiếng ở Sóc Trăng. Hương vị hòa quyện văn hóa Khmer – Hoa – Việt, nước lèo thơm mắm bò hóc, ăn kèm cá lóc, tôm, heo quay và rau sống.</p>
+  </section>
+
+  <section id="nguyenlieu" class="card">
+    <h2>2. Nguyên liệu</h2>
+
+    <h3>Nguyên liệu chính:</h3>
+    <ul>
+      <li>Cá lóc (cá quả)</li>
+      <li>Tôm tươi</li>
+      <li>Mắm bò hóc</li>
+      <li>Sả, hành tím, tỏi</li>
+      <li>Nước dùng xương hoặc nước lọc</li>
+    </ul>
+
+    <h3>Nguyên liệu ăn kèm:</h3>
+    <ul>
+      <li>Thịt heo quay</li>
+      <li>Bún tươi</li>
+      <li>Rau sống: giá, húng quế, rau thơm, bắp chuối bào</li>
+      <li>Ớt, chanh, nước mắm</li>
+    </ul>
+  </section>
+
+  <section id="chebien" class="card">
+    <h2>3. Cách chế biến</h2>
+
+    <div class="chebien">
+      <div class="text">
+        <h4>Bước 1: Chuẩn bị nguyên liệu</h4>
+        <ul>
+          <li>Làm sạch cá lóc.</li>
+          <li>Lột vỏ tôm.</li>
+          <li>Chuẩn bị heo quay và rau sống.</li>
+          <li>Băm tỏi, hành tím; đập dập sả.</li>
+        </ul>
+
+        <h4>Bước 2: Nấu nước lèo</h4>
+        <ul>
+          <li>Phi thơm hành tỏi.</li>
+          <li>Cho mắm bò hóc vào, lọc lấy nước trong.</li>
+          <li>Đổ nước dùng vào nồi, cho sả vào đun sôi.</li>
+          <li>Thả cá và tôm vào.</li>
+          <li>Nêm muối, đường, nước mắm.</li>
+        </ul>
+
+        <h4>Bước 3: Hoàn thành</h4>
+        <ul>
+          <li>Cho bún vào tô, xếp cá, tôm, heo quay lên.</li>
+          <li>Chan nước lèo nóng.</li>
+          <li>Thêm rau sống.</li>
+        </ul>
+      </div>
+
+      <div class="video">
+        <iframe width="100%" height="100%" src="https://www.youtube.com/embed/r03VeYGqOqg"
+          title="YouTube video player" frameborder="0" allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+
+  <section id="diadiem" class="card">
+    <h2>4. Địa điểm</h2>
+    <ul>
+      <li><b>Quán bún nước lèo Bà Xím</b> — 45 Phú Lợi, Phường 2, Sóc Trăng</li>
+      <li><b>Quán bún nước lèo Thảo</b> — 52A Phú Lợi, Phường 2, Sóc Trăng</li>
+      <li><b>Quán bún nước lèo Cá Đồng</b> — 655 Quốc lộ 1A, Phường 2, Sóc Trăng</li>
+      <li><b>Quán bún nước lèo Cây Nhãn</b> — 18 Võ Đình Sâm, Phường 6, Sóc Trăng</li>
+      <li><b>Quán bún nước lèo Quế Nhi</b> — 38 Phú Lợi, Phường 2, Sóc Trăng</li>
+      <li><b>Quán bún nước lèo Cô Nga</b> — 101 Nguyễn Chí Thanh, Phường 6, Sóc Trăng</li>
+    </ul>
+  </section>
+
+  <section id="hinhanh" class="card">
+    <h2>5. Hình ảnh</h2>
+
+    <div class="gallery">
+      <img src="https://i.pinimg.com/1200x/c6/bc/7e/c6bc7ea793ecd13d084b5633ef89558c.jpg" alt="Bún nước lèo 1">
+<img src="https://i.pinimg.com/736x/e0/1a/5b/e01a5b248059df65fd3508673b6ee38a.jpg" alt="Bún nước lèo 2">
+      <img src="https://i.pinimg.com/736x/f0/a6/11/f0a611e633cf78fdf0256ec17b4701dc.jpg" alt="Bún nước lèo 3">
+      <img src="https://i.pinimg.com/736x/36/59/b2/3659b27480ea72de2b806ede9a0508a7.jpg" alt="Bún nước lèo 4">
+    </div>
+
+  </section>
+
+  <section id="lienhe" class="card">
+    <h2>6. Liên hệ & Bản đồ</h2>
+    <p>Email: lieudat2008@gmail.com — SĐT: 0848364214</p>
+
+    <div style="margin-top:12px;">
+      <iframe class="map" style="width:100%;height:300px;border:0;border-radius:10px"
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3926.…%25C3%25B3c%20Tr%25C4%2591ng!5e0!3m2!1svi!2s!4v1700000000000" loading="lazy"></iframe>
+    </div>
+  </section>
+
+</div>
+
+<!-- FOOTER CREATOR -->
+<footer style="
+    text-align:center;
+    padding:12px;
+    font-size:14px;
+    color:#333;
+    opacity:0.8;
+">
+    Creator: <b>Liêu Tấn Đạt – 12A2</b>
+</footer>
+
+</body>
+</html>
